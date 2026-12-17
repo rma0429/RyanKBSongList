@@ -15,8 +15,8 @@ yt_link: https://music.youtube.com/watch?v=r1C69fzfGBM&si=XNYTfoKmUqDxAF-Q
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/StephanieH]] (Ab)
-> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/小丰]] (A)
+> - **🎤 演唱：** [[Singer/StephanieH]] (Ab)
+> - **🎤 演唱：** [[Singer/小丰]] (A)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
@@ -24,7 +24,7 @@ yt_link: https://music.youtube.com/watch?v=r1C69fzfGBM&si=XNYTfoKmUqDxAF-Q
 
 
 > [!lyrics]
-> ![[66 Publish/RyanKBSongList/assets/Que sera.png]]
+> ![[assets/Que sera.png]]
 >
 >
 > - Intr ：

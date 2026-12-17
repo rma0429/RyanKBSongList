@@ -21,7 +21,7 @@ yt_link: https://music.youtube.com/watch?v=OIgq9spZnhk&si=-Hbqfsi5ZdQ-IwEr
 
 
 > [!lyrics]
-> ![[66 Publish/RyanKBSongList/assets/Baby I love your way.png]]
+> ![[assets/Baby I love your way.png]]
 >
 >
 > - Intr ：

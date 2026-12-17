@@ -23,7 +23,7 @@ yt_link: https://music.youtube.com/watch?v=4jA-_g_iSY0&si=N0X88rgK9fRMvuTx
 
 
 > [!lyrics]
-> ![[66 Publish/RyanKBSongList/assets/I Want To Know What Love Is.png]]
+> ![[assets/I Want To Know What Love Is.png]]
 >
 >
 > - Intr ：

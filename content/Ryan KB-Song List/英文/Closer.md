@@ -14,7 +14,7 @@ yt_link: https://music.youtube.com/watch?v=r7zTKRonHXM
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/Ryan]] (Bb)
+> - **🎤 演唱：** [[Singer/Ryan]] (Bb)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 

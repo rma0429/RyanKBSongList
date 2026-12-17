@@ -21,7 +21,7 @@ yt_link: https://music.youtube.com/watch?v=gTwn_LoH7ig&si=3lGo3hLi_UWQjH7m
 
 
 > [!lyrics]
-> ![[66 Publish/RyanKBSongList/assets/Careless Wisper.png]]
+> ![[assets/Careless Wisper.png]]
 >
 >**Mute ACC 4**
 > - Intr ：

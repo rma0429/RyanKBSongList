@@ -15,8 +15,8 @@ yt_link: https://music.youtube.com/watch?v=tN2XpeMnE5w&si=0sLKsBv875X3gzxv
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/StephanieH]] (Bb)
-> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/小丰]] (Bb)
+> - **🎤 演唱：** [[Singer/StephanieH]] (Bb)
+> - **🎤 演唱：** [[Singer/小丰]] (Bb)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
@@ -24,7 +24,7 @@ yt_link: https://music.youtube.com/watch?v=tN2XpeMnE5w&si=0sLKsBv875X3gzxv
 
 
 > [!lyrics]
-> ![[66 Publish/RyanKBSongList/assets/Have I told you lately.png]]
+> ![[assets/Have I told you lately.png]]
 >
 >
 > - Intr ：

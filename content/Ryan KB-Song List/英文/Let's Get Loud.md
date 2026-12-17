@@ -21,7 +21,7 @@ yt_link: https://music.youtube.com/watch?v=-s-nofeiBs8&si=1FHG_k_rMn6t6qRs
 
 
 > [!lyrics]
-> ![[66 Publish/RyanKBSongList/assets/Let's Get Loud.png]]
+> ![[assets/Let's Get Loud.png]]
 >
 >
 > - Intr ：[1-3]

@@ -14,14 +14,14 @@ yt_link: https://music.youtube.com/watch?v=2_0GFK6E4cU&si=6V6Vz3NPwDVctcPy
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/小天]] (Eb)
+> - **🎤 演唱：** [[Singer/小天]] (Eb)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
 > - 🥁 8Bt GtrBand - 2 (BPM: 92)
 
 > [!lyrics]
-> ![[66 Publish/RyanKBSongList/assets/Love more.png]]
+> ![[assets/Love more.png]]
 >
 >
 >

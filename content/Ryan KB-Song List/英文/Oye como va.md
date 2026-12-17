@@ -21,7 +21,7 @@ yt_link: https://music.youtube.com/watch?v=edDQFmK7HHg&si=rBKpeN8Njc-nyjwt
 
 
 > [!lyrics]
-> ![[66 Publish/RyanKBSongList/assets/Oye como va.png]]
+> ![[assets/Oye como va.png]]
 >
 >
 > - Intr ：

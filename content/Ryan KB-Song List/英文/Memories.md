@@ -21,7 +21,7 @@ yt_link: https://music.youtube.com/watch?v=lNilb-EaTOU&si=DFd31oh1wQUFTegI
 
 
 > [!lyrics]
-> ![[66 Publish/RyanKBSongList/assets/Memories.png]]
+> ![[assets/Memories.png]]
 >
 >
 > - Intr ：

@@ -16,9 +16,9 @@ yt_link: https://music.youtube.com/watch?v=dElRVQFqj-k&si=DF5GuTl1CpmP3uV9
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/StephanieH]] (F)
-> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/小丰]] (F)
-> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/虹竹]] (Gb)
+> - **🎤 演唱：** [[Singer/StephanieH]] (F)
+> - **🎤 演唱：** [[Singer/小丰]] (F)
+> - **🎤 演唱：** [[Singer/虹竹]] (Gb)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
@@ -26,7 +26,7 @@ yt_link: https://music.youtube.com/watch?v=dElRVQFqj-k&si=DF5GuTl1CpmP3uV9
 
 
 > [!lyrics]
-> ![[66 Publish/RyanKBSongList/assets/Merry you.png]]
+> ![[assets/Merry you.png]]
 >
 >
 > - Intr ：

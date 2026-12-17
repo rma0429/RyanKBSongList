@@ -14,7 +14,7 @@ yt_link: https://music.youtube.com/watch?v=QhRaMwEmlCw&si=qIfSNnpHt8WnyLBl
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/小丰]] (C)
+> - **🎤 演唱：** [[Singer/小丰]] (C)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
@@ -22,7 +22,7 @@ yt_link: https://music.youtube.com/watch?v=QhRaMwEmlCw&si=qIfSNnpHt8WnyLBl
 
 
 > [!lyrics]
-> ![[66 Publish/RyanKBSongList/assets/When I fall in love.png]]
+> ![[assets/When I fall in love.png]]
 >
 >
 > - Intr ：

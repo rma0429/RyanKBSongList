@@ -17,9 +17,9 @@ yt_link: https://music.youtube.com/watch?v=lGfeCe0DHtI&si=u4HhuuRD18vCkaR_
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/StephanieH]] (G)
-> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/虹竹]] (G)
-> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/小丰]] (G)
+> - **🎤 演唱：** [[Singer/StephanieH]] (G)
+> - **🎤 演唱：** [[Singer/虹竹]] (G)
+> - **🎤 演唱：** [[Singer/小丰]] (G)
 > - **🎤 演唱：** [[Djavan]] (F)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
@@ -30,9 +30,9 @@ yt_link: https://music.youtube.com/watch?v=lGfeCe0DHtI&si=u4HhuuRD18vCkaR_
 
 
 > [!lyrics]
-> ![[66 Publish/RyanKBSongList/assets/Cheek to cheek.png]]
+> ![[assets/Cheek to cheek.png]]
 >
->![[66 Publish/RyanKBSongList/assets/Cheek to cheek.jpg]]
+>![[assets/Cheek to cheek.jpg]]
 
 
 

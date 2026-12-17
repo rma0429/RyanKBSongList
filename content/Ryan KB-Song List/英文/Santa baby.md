@@ -14,7 +14,7 @@ yt_link: https://music.youtube.com/watch?v=QFx3MWkn3Zo&si=EoorYeNZRW-bAWT8
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/StephanieH]] (Db)
+> - **🎤 演唱：** [[Singer/StephanieH]] (Db)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
@@ -22,7 +22,7 @@ yt_link: https://music.youtube.com/watch?v=QFx3MWkn3Zo&si=EoorYeNZRW-bAWT8
 
 
 > [!lyrics]
-> ![[66 Publish/RyanKBSongList/assets/Santa baby.png]]
+> ![[assets/Santa baby.png]]
 >
 >
 > - Intr ：

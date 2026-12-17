@@ -14,7 +14,7 @@ yt_link: https://music.youtube.com/watch?v=HcRQiNHrsoQ&si=o1BGeAgnAab_Vaxd
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/StephanieH]] (C)
+> - **🎤 演唱：** [[Singer/StephanieH]] (C)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
@@ -22,7 +22,7 @@ yt_link: https://music.youtube.com/watch?v=HcRQiNHrsoQ&si=o1BGeAgnAab_Vaxd
 
 
 > [!lyrics]
-> ![[66 Publish/RyanKBSongList/assets/The very thought of you.png]]
+> ![[assets/The very thought of you.png]]
 >
 >
 > - Intr ：

@@ -14,7 +14,7 @@ yt_link: https://music.youtube.com/watch?v=co2FK0WbXX0&si=JL3qY-1PUgdbCMNr
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/StephanieH]] (C)
+> - **🎤 演唱：** [[Singer/StephanieH]] (C)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
@@ -22,7 +22,7 @@ yt_link: https://music.youtube.com/watch?v=co2FK0WbXX0&si=JL3qY-1PUgdbCMNr
 
 
 > [!lyrics]
-> ![[66 Publish/RyanKBSongList/assets/Is this love.png]]
+> ![[assets/Is this love.png]]
 >
 >6356.16356
 > - Intr ：

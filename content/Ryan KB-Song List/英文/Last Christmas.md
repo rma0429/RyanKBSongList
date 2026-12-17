@@ -14,7 +14,7 @@ yt_link: https://music.youtube.com/watch?v=GJvGf_ifiKw&si=5fSmXxxOQR7TvRGm
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/小丰]] (Eb)
+> - **🎤 演唱：** [[Singer/小丰]] (Eb)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
@@ -22,7 +22,7 @@ yt_link: https://music.youtube.com/watch?v=GJvGf_ifiKw&si=5fSmXxxOQR7TvRGm
 
 
 > [!lyrics]
-> ![[66 Publish/RyanKBSongList/assets/Last Christmas.png]]
+> ![[assets/Last Christmas.png]]
 >
 >
 > - Intr ：

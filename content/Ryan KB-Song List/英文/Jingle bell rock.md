@@ -15,8 +15,8 @@ yt_link: https://music.youtube.com/watch?v=BzKgNZ6cAjA&si=G-swiK2AObSNR0y7
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/小丰]] (A)
-> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/StephanieH]] (G)
+> - **🎤 演唱：** [[Singer/小丰]] (A)
+> - **🎤 演唱：** [[Singer/StephanieH]] (G)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
@@ -24,7 +24,7 @@ yt_link: https://music.youtube.com/watch?v=BzKgNZ6cAjA&si=G-swiK2AObSNR0y7
 
 
 > [!lyrics]
-> ![[66 Publish/RyanKBSongList/assets/Jingle bell rock.png]]
+> ![[assets/Jingle bell rock.png]]
 >
 >
 > - Intr ：

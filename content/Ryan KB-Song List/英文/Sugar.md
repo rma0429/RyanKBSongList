@@ -15,7 +15,7 @@ yt_link: https://music.youtube.com/watch?v=wSOc5jmvF-k&si=9lo6p3eF8mwzcwFb
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/StephanieH]] (C)
+> - **🎤 演唱：** [[Singer/StephanieH]] (C)
 > - RYAN Bb
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
@@ -25,7 +25,7 @@ yt_link: https://music.youtube.com/watch?v=wSOc5jmvF-k&si=9lo6p3eF8mwzcwFb
 
 
 > [!lyrics]
-> ![[66 Publish/RyanKBSongList/assets/Sugar.png]]
+> ![[assets/Sugar.png]]
 >
 >4…6…2…1…
 > - Intr ：

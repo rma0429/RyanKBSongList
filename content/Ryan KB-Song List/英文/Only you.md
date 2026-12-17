@@ -21,7 +21,7 @@ yt_link: https://music.youtube.com/watch?v=tqw4yHAK5J4&si=gib6DZx3D_theFq2
 
 
 > [!lyrics]
-> ![[66 Publish/RyanKBSongList/assets/Only you.png]]
+> ![[assets/Only you.png]]
 >
 >
 > - Intr ：

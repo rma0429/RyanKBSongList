@@ -18,9 +18,9 @@ yt_link: https://music.youtube.com/watch?v=KYwA5k00p2I&si=BYyOOpHKtUXAECrT
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/StephanieH]] (Ab)
-> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/小丰]] (C)
-> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/虹竹]] (C)
+> - **🎤 演唱：** [[Singer/StephanieH]] (Ab)
+> - **🎤 演唱：** [[Singer/小丰]] (C)
+> - **🎤 演唱：** [[Singer/虹竹]] (C)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
@@ -28,7 +28,7 @@ yt_link: https://music.youtube.com/watch?v=KYwA5k00p2I&si=BYyOOpHKtUXAECrT
 
 
 > [!lyrics]
-> ![[66 Publish/RyanKBSongList/assets/Just the two of us.png]]
+> ![[assets/Just the two of us.png]]
 >
 >
 > - Intr ：

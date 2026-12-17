@@ -16,9 +16,9 @@ yt_link: https://music.youtube.com/watch?v=T_8o2oEt2hg&si=YphIdyxRd2c2YA3h
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/StephanieH]] (Db)
-> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/小丰]] (Db)
-> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/虹竹]] (Eb)
+> - **🎤 演唱：** [[Singer/StephanieH]] (Db)
+> - **🎤 演唱：** [[Singer/小丰]] (Db)
+> - **🎤 演唱：** [[Singer/虹竹]] (Eb)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
@@ -26,7 +26,7 @@ yt_link: https://music.youtube.com/watch?v=T_8o2oEt2hg&si=YphIdyxRd2c2YA3h
 
 
 > [!lyrics]
-> ![[66 Publish/RyanKBSongList/assets/I wish you love.png]]
+> ![[assets/I wish you love.png]]
 >
 >
 > - Intr ：

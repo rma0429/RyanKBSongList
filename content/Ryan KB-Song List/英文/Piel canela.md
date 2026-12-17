@@ -21,7 +21,7 @@ yt_link: https://music.youtube.com/watch?v=oMj0RQen1U0&si=krzwrFOIr-L5Q_uy
 
 
 > [!lyrics]
-> ![[66 Publish/RyanKBSongList/assets/Piel canela.png]]
+> ![[assets/Piel canela.png]]
 >
 >
 > 555 5# 6 4 7

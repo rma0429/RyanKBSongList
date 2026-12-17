@@ -14,7 +14,7 @@ yt_link: https://music.youtube.com/watch?v=Tqc_EhmL8-E&si=0FTo0_UjebTuJP9M
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/小丰]] (F)
+> - **🎤 演唱：** [[Singer/小丰]] (F)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
@@ -22,7 +22,7 @@ yt_link: https://music.youtube.com/watch?v=Tqc_EhmL8-E&si=0FTo0_UjebTuJP9M
 
 
 > [!lyrics]
-> ![[66 Publish/RyanKBSongList/assets/It's your thing.png]]
+> ![[assets/It's your thing.png]]
 >
 >
 > - Intr ：

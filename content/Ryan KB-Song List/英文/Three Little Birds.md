@@ -14,7 +14,7 @@ yt_link: https://music.youtube.com/watch?v=MUNNRAdizz0&si=ey1p69xfa5t2ezuq
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/StephanieH]] (A)
+> - **🎤 演唱：** [[Singer/StephanieH]] (A)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
@@ -22,7 +22,7 @@ yt_link: https://music.youtube.com/watch?v=MUNNRAdizz0&si=ey1p69xfa5t2ezuq
 
 
 > [!lyrics]
-> ![[66 Publish/RyanKBSongList/assets/Three Little Birds.png]]
+> ![[assets/Three Little Birds.png]]
 >
 >.. 1 2 1 5 3 2 1 .. 1 2 1 5 3 2 1 11 11
 > - Intr ：

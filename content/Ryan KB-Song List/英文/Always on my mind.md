@@ -21,7 +21,7 @@ yt_link: https://music.youtube.com/watch?v=0eJ7C7-NQJ0&si=pzVF58oZF_PLht-u
 
 
 > [!lyrics]
-> ![[66 Publish/RyanKBSongList/assets/Always on my mind.png]]
+> ![[assets/Always on my mind.png]]
 >
 >
 > - Intr ：

@@ -14,7 +14,7 @@ yt_link: https://music.youtube.com/watch?v=xz5W5bKLj_4&si=0hpzJRc2KCHy2Oqo
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/StephanieH]] (Bb)
+> - **🎤 演唱：** [[Singer/StephanieH]] (Bb)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
@@ -22,7 +22,7 @@ yt_link: https://music.youtube.com/watch?v=xz5W5bKLj_4&si=0hpzJRc2KCHy2Oqo
 
 
 > [!lyrics]
-> ![[66 Publish/RyanKBSongList/assets/I got you under my skin.png]]
+> ![[assets/I got you under my skin.png]]
 >
 >
 > 2M 6M

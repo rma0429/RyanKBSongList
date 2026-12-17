@@ -18,9 +18,9 @@ yt_link: https://music.youtube.com/watch?v=o51p5IRJ5Tc&si=1_U7SuJwXF94Jntg
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/StephanieH]] (Bb)
-> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/虹竹]] (C)
-> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/小丰]] (B)
+> - **🎤 演唱：** [[Singer/StephanieH]] (Bb)
+> - **🎤 演唱：** [[Singer/虹竹]] (C)
+> - **🎤 演唱：** [[Singer/小丰]] (B)
 > - **🎤 演唱：** [[Djavan]] (Ab)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
@@ -32,7 +32,7 @@ yt_link: https://music.youtube.com/watch?v=o51p5IRJ5Tc&si=1_U7SuJwXF94Jntg
 
 
 > [!lyrics]
-> ![[66 Publish/RyanKBSongList/assets/How deep is your love.png]]
+> ![[assets/How deep is your love.png]]
 >
 >
 > - Intr ：

@@ -22,8 +22,8 @@ yt_link: https://music.youtube.com/watch?v=yOzEeJZ92X8&si=747WCWgyyrx5fAX7
 
 
 > [!lyrics]
->  ![[66 Publish/RyanKBSongList/assets/Come Fly With Me.png]]
+>  ![[assets/Come Fly With Me.png]]
 >
 >
 >End [2]
-> ![[66 Publish/RyanKBSongList/assets/Come Fly With Me.jpg]]
+> ![[assets/Come Fly With Me.jpg]]

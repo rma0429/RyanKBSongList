@@ -18,9 +18,9 @@ yt_link: https://music.youtube.com/watch?v=S_JeuGdXl5o&si=zoNhfU51ZM5PI-1N
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/StephanieH]] (Eb)
-> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/小丰]] (Eb)
-> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/虹竹]] (F)
+> - **🎤 演唱：** [[Singer/StephanieH]] (Eb)
+> - **🎤 演唱：** [[Singer/小丰]] (Eb)
+> - **🎤 演唱：** [[Singer/虹竹]] (F)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
@@ -29,7 +29,7 @@ yt_link: https://music.youtube.com/watch?v=S_JeuGdXl5o&si=zoNhfU51ZM5PI-1N
 
 
 > [!lyrics]
-> ![[66 Publish/RyanKBSongList/assets/Feel like making love.png]]
+> ![[assets/Feel like making love.png]]
 >
 >
 > - Intr ：

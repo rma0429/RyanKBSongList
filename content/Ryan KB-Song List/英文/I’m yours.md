@@ -17,9 +17,9 @@ yt_link: https://music.youtube.com/watch?v=A93OQy81TYs&si=sp6KD-IBfNk1-V5M
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/StephanieH]] (C)
-> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/小丰]] (D)
-> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/虹竹]] (E)
+> - **🎤 演唱：** [[Singer/StephanieH]] (C)
+> - **🎤 演唱：** [[Singer/小丰]] (D)
+> - **🎤 演唱：** [[Singer/虹竹]] (E)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
@@ -28,7 +28,7 @@ yt_link: https://music.youtube.com/watch?v=A93OQy81TYs&si=sp6KD-IBfNk1-V5M
 
 
 > [!lyrics]
-> ![[66 Publish/RyanKBSongList/assets/I’m yours.png]]
+> ![[assets/I’m yours.png]]
 >
 >
 > - Intr ：

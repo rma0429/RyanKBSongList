@@ -21,7 +21,7 @@ yt_link: https://music.youtube.com/watch?v=FXovf5dsRTw&si=UpTW7pV-7smGssER
 
 
 > [!lyrics]
-> ![[66 Publish/RyanKBSongList/assets/Despacito.png]]
+> ![[assets/Despacito.png]]
 >
 >
 > - Intr ：

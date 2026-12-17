@@ -15,8 +15,8 @@ yt_link: https://music.youtube.com/watch?v=FkxEE7wZ83c&si=bAktUE1ktsendbuL
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/StephanieH]] (F)
-> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/小丰]] (G)
+> - **🎤 演唱：** [[Singer/StephanieH]] (F)
+> - **🎤 演唱：** [[Singer/小丰]] (G)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
@@ -24,7 +24,7 @@ yt_link: https://music.youtube.com/watch?v=FkxEE7wZ83c&si=bAktUE1ktsendbuL
 
 
 > [!lyrics]
-> ![[66 Publish/RyanKBSongList/assets/Love Never Felt So Good.png]]
+> ![[assets/Love Never Felt So Good.png]]
 >
 >
 > - Intr ：

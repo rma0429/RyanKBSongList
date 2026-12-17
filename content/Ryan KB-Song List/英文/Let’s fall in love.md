@@ -14,7 +14,7 @@ yt_link: https://music.youtube.com/watch?v=fF6x1ta9j1w&si=uyjMWyiwnge-WEkq
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/StephanieH]] (F)
+> - **🎤 演唱：** [[Singer/StephanieH]] (F)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
@@ -22,7 +22,7 @@ yt_link: https://music.youtube.com/watch?v=fF6x1ta9j1w&si=uyjMWyiwnge-WEkq
 
 
 > [!lyrics]
-> ![[66 Publish/RyanKBSongList/assets/Let’s fall in love.png]]
+> ![[assets/Let’s fall in love.png]]
 >
 >
 > - Intr ：

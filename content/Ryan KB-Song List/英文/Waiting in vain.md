@@ -21,7 +21,7 @@ yt_link: https://music.youtube.com/watch?v=AIqMwIqeydQ&si=GzXcdeZXWz6B6LRp
 
 
 > [!lyrics]
-> ![[66 Publish/RyanKBSongList/assets/Waiting in vain.png]]
+> ![[assets/Waiting in vain.png]]
 >
 >
 > - Intr ：

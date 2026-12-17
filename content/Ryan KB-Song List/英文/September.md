@@ -23,7 +23,7 @@ yt_link: https://music.youtube.com/watch?v=B2mmDEv0OEk&si=2fMd8rKzbzzDwpwy
 
 
 > [!lyrics]
-> ![[66 Publish/RyanKBSongList/assets/September.png]]
+> ![[assets/September.png]]
 >
 >
 > - Intr ：

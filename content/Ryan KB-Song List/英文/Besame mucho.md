@@ -15,8 +15,8 @@ yt_link: https://music.youtube.com/watch?v=LLsg_Lk819s&si=haIlw_2Epkq0owiw
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/StephanieH]] (C)
-> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/小丰]] (C)
+> - **🎤 演唱：** [[Singer/StephanieH]] (C)
+> - **🎤 演唱：** [[Singer/小丰]] (C)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
@@ -24,7 +24,7 @@ yt_link: https://music.youtube.com/watch?v=LLsg_Lk819s&si=haIlw_2Epkq0owiw
 
 
 > [!lyrics]
-> ![[66 Publish/RyanKBSongList/assets/Besame mucho.png]]
+> ![[assets/Besame mucho.png]]
 >
 >
 > - Intr ：

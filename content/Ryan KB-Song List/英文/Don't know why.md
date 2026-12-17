@@ -17,9 +17,9 @@ yt_link: https://music.youtube.com/watch?v=GtOcxj3NDBI&si=TfZ9AEhwM42IMYKY
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/StephanieH]] (Bb)
-> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/小丰]] (Bb)
-> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/虹竹]] (C)
+> - **🎤 演唱：** [[Singer/StephanieH]] (Bb)
+> - **🎤 演唱：** [[Singer/小丰]] (Bb)
+> - **🎤 演唱：** [[Singer/虹竹]] (C)
 > - **🎤 演唱：** [[Djavan]] (Bb)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
@@ -27,7 +27,7 @@ yt_link: https://music.youtube.com/watch?v=GtOcxj3NDBI&si=TfZ9AEhwM42IMYKY
 > - 🥁 Acoustic Pop - 55 (BPM: 90)
 
 > [!lyrics]
-> ![[66 Publish/RyanKBSongList/assets/Don't know why.png]]
+> ![[assets/Don't know why.png]]
 >
 >
 > - Intr ：

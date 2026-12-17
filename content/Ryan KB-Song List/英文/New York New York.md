@@ -15,8 +15,8 @@ yt_link: https://music.youtube.com/watch?v=NogjmRMj_co&si=ceAKS9-AIRLuYoyk
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/StephanieH]] (B)
-> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/虹竹]] (B)
+> - **🎤 演唱：** [[Singer/StephanieH]] (B)
+> - **🎤 演唱：** [[Singer/虹竹]] (B)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
@@ -24,7 +24,7 @@ yt_link: https://music.youtube.com/watch?v=NogjmRMj_co&si=ceAKS9-AIRLuYoyk
 
 
 > [!lyrics]
-> ![[66 Publish/RyanKBSongList/assets/New York New York.png]]
+> ![[assets/New York New York.png]]
 >
 >
 > - Intr ：

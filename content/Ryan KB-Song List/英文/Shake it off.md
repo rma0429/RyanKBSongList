@@ -14,7 +14,7 @@ yt_link: https://music.youtube.com/watch?v=sWMk8dwljFU&si=2xJ0noTBfLSoFgZ6
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/StephanieH]] (Eb)
+> - **🎤 演唱：** [[Singer/StephanieH]] (Eb)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
@@ -22,7 +22,7 @@ yt_link: https://music.youtube.com/watch?v=sWMk8dwljFU&si=2xJ0noTBfLSoFgZ6
 
 
 > [!lyrics]
-> ![[66 Publish/RyanKBSongList/assets/Shake it off.png]]
+> ![[assets/Shake it off.png]]
 >
 >
 > - Intr ：

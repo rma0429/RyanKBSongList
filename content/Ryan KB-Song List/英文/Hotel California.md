@@ -14,7 +14,7 @@ yt_link: https://music.youtube.com/watch?v=BciS5krYL80&si=ximEt_de1QN5z1AG
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/StephanieH]] (D)
+> - **🎤 演唱：** [[Singer/StephanieH]] (D)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
@@ -22,7 +22,7 @@ yt_link: https://music.youtube.com/watch?v=BciS5krYL80&si=ximEt_de1QN5z1AG
 
 
 > [!lyrics]
-> ![[66 Publish/RyanKBSongList/assets/Hotel California.png]]
+> ![[assets/Hotel California.png]]
 >
 >
 > - Intr ：

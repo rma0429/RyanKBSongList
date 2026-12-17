@@ -15,8 +15,8 @@ yt_link: https://music.youtube.com/watch?v=m-3MNcF2COk&si=t-yl6ylD3m01zxJI
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/StephanieH]] (C)
-> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/小天]] (D)
+> - **🎤 演唱：** [[Singer/StephanieH]] (C)
+> - **🎤 演唱：** [[Singer/小天]] (D)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
@@ -24,7 +24,7 @@ yt_link: https://music.youtube.com/watch?v=m-3MNcF2COk&si=t-yl6ylD3m01zxJI
 
 
 > [!lyrics]
-> ![[66 Publish/RyanKBSongList/assets/Mojito.png]]
+> ![[assets/Mojito.png]]
 >
 >In:
 >2 3 6 6 2 5 1 1

@@ -16,9 +16,9 @@ yt_link: https://music.youtube.com/watch?v=Hx4nWW9z0ig&si=vJb1ex9UOrYIcP3W
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/StephanieH]] (A)
-> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/小丰]] (A)
-> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/虹竹]] (A)
+> - **🎤 演唱：** [[Singer/StephanieH]] (A)
+> - **🎤 演唱：** [[Singer/小丰]] (A)
+> - **🎤 演唱：** [[Singer/虹竹]] (A)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
@@ -26,7 +26,7 @@ yt_link: https://music.youtube.com/watch?v=Hx4nWW9z0ig&si=vJb1ex9UOrYIcP3W
 
 
 > [!lyrics]
-> ![[66 Publish/RyanKBSongList/assets/Dance monkey.png]]
+> ![[assets/Dance monkey.png]]
 >
 >
 > - Intr ：

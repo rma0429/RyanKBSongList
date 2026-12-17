@@ -19,11 +19,11 @@ yt_link: https://music.youtube.com/watch?v=3pYqVj-FyBk&si=OzWwh0zb6mkiSh8V
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/StephanieH]] (G)
-> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/虹竹]] (G)
-> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/小丰]] (Ab)
+> - **🎤 演唱：** [[Singer/StephanieH]] (G)
+> - **🎤 演唱：** [[Singer/虹竹]] (G)
+> - **🎤 演唱：** [[Singer/小丰]] (Ab)
 > - **🎤 演唱：** [[Djavan]] (G)
-> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/小天]] (G)
+> - **🎤 演唱：** [[Singer/小天]] (G)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
@@ -33,6 +33,6 @@ yt_link: https://music.youtube.com/watch?v=3pYqVj-FyBk&si=OzWwh0zb6mkiSh8V
 >   
 
 > [!lyrics]
-> ![[66 Publish/RyanKBSongList/assets/Can't take my eyes off you.png]]
+> ![[assets/Can't take my eyes off you.png]]
 >
 >

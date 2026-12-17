@@ -14,7 +14,7 @@ yt_link: https://music.youtube.com/watch?v=hgGlDovNMog&si=KNotIRT71mBlH7gN
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/虹竹]] (Eb)
+> - **🎤 演唱：** [[Singer/虹竹]] (Eb)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
@@ -22,7 +22,7 @@ yt_link: https://music.youtube.com/watch?v=hgGlDovNMog&si=KNotIRT71mBlH7gN
 
 
 > [!lyrics]
-> ![[66 Publish/RyanKBSongList/assets/Englishman In New York.png]]
+> ![[assets/Englishman In New York.png]]
 >
 >
 > - Intr ：

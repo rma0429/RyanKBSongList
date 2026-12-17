@@ -14,7 +14,7 @@ yt_link: https://music.youtube.com/watch?v=NM7FjLzaKbE&si=MagtJETOB5-e8wnv
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/StephanieH]] (Bb)
+> - **🎤 演唱：** [[Singer/StephanieH]] (Bb)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
@@ -22,7 +22,7 @@ yt_link: https://music.youtube.com/watch?v=NM7FjLzaKbE&si=MagtJETOB5-e8wnv
 
 
 > [!lyrics]
-> ![[66 Publish/RyanKBSongList/assets/I love you for a sentimental reason.png]]
+> ![[assets/I love you for a sentimental reason.png]]
 >
 >
 > - Intr ：

@@ -14,7 +14,7 @@ yt_link: https://music.youtube.com/watch?v=zcP8xLmTKmw&si=ADV1kFNZp4w7sgA8
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/StephanieH]] (B)
+> - **🎤 演唱：** [[Singer/StephanieH]] (B)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
@@ -22,7 +22,7 @@ yt_link: https://music.youtube.com/watch?v=zcP8xLmTKmw&si=ADV1kFNZp4w7sgA8
 
 
 > [!lyrics]
-> ![[66 Publish/RyanKBSongList/assets/I Don't Want To Talk About It.png]]
+> ![[assets/I Don't Want To Talk About It.png]]
 >
 >[In.] [1-1]
 2…5…1…1…[V.]

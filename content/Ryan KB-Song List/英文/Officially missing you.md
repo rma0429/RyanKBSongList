@@ -14,7 +14,7 @@ yt_link: https://music.youtube.com/watch?v=CriSEcU_3fo&si=T7TpfuvyZxYPFnrQ
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/小丰]] (Ab)
+> - **🎤 演唱：** [[Singer/小丰]] (Ab)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
@@ -22,7 +22,7 @@ yt_link: https://music.youtube.com/watch?v=CriSEcU_3fo&si=T7TpfuvyZxYPFnrQ
 
 
 > [!lyrics]
-> ![[66 Publish/RyanKBSongList/assets/Officially missing you.png]]
+> ![[assets/Officially missing you.png]]
 >
 >
 > - Intr ：

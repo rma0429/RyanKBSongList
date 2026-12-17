@@ -21,7 +21,7 @@ yt_link: https://music.youtube.com/watch?v=bZOnNIVZLY0&si=6alookY_u5zjPNdu
 
 
 > [!lyrics]
-> ![[66 Publish/RyanKBSongList/assets/Quizas quizás.png]]
+> ![[assets/Quizas quizás.png]]
 >
 > 6…2.3M.
 > 6…2.3M.

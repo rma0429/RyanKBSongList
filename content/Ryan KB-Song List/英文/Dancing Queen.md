@@ -15,8 +15,8 @@ yt_link: https://music.youtube.com/watch?v=YkLLcIKhJ64&si=qTySHmkxwfmr6xwF
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/StephanieH]] (G)
-> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/小丰]] (A)
+> - **🎤 演唱：** [[Singer/StephanieH]] (G)
+> - **🎤 演唱：** [[Singer/小丰]] (A)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
@@ -24,7 +24,7 @@ yt_link: https://music.youtube.com/watch?v=YkLLcIKhJ64&si=qTySHmkxwfmr6xwF
 
 
 > [!lyrics]
-> ![[66 Publish/RyanKBSongList/assets/Dancing Queen.png]]
+> ![[assets/Dancing Queen.png]]
 >
 >
 > - Intr ：

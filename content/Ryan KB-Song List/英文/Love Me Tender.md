@@ -21,7 +21,7 @@ yt_link: https://music.youtube.com/watch?v=i0aSp7C_EyU&si=Kx279ty0vUfso5gs
 
 
 > [!lyrics]
-> ![[66 Publish/RyanKBSongList/assets/Love Me Tender.png]]
+> ![[assets/Love Me Tender.png]]
 >
 >
 > - Intr ：

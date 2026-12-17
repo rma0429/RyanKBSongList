@@ -14,7 +14,7 @@ yt_link: https://music.youtube.com/watch?v=rAn-AWXtHv0&si=3lB55P4Q_qgyiGuN
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/虹竹]] (E)
+> - **🎤 演唱：** [[Singer/虹竹]] (E)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
@@ -22,7 +22,7 @@ yt_link: https://music.youtube.com/watch?v=rAn-AWXtHv0&si=3lB55P4Q_qgyiGuN
 
 
 > [!lyrics]
-> ![[66 Publish/RyanKBSongList/assets/Imagine.png]]
+> ![[assets/Imagine.png]]
 >
 >
 > - Intr ：
