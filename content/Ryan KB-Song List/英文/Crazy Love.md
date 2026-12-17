@@ -21,7 +21,7 @@ yt_link: https://music.youtube.com/watch?v=OIaKy1vM9hs&si=heSmLBoKwZWpoWvQ
 
 
 > [!lyrics]
-> ![[assets/Crazy Love.png]]
+> ![[66 Publish/RyanKBSongList/assets/Crazy Love.png]]
 >
 >
 > - Intr ：

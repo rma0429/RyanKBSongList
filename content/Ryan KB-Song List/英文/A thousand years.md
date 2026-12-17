@@ -16,9 +16,9 @@ yt_link: https://music.youtube.com/watch?v=TA1W-pHNKl8&si=sLv1AxMHKL82sEQn
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[StephanieH]] (A)
-> - **🎤 演唱：** [[虹竹]] (D)
-> - **🎤 演唱：** [[小丰]] (G)
+> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/StephanieH]] (A)
+> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/虹竹]] (D)
+> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/小丰]] (G)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
@@ -26,7 +26,7 @@ yt_link: https://music.youtube.com/watch?v=TA1W-pHNKl8&si=sLv1AxMHKL82sEQn
 
 
 > [!lyrics]
-> ![[assets/A thousand years.png]]
+> ![[66 Publish/RyanKBSongList/assets/A thousand years.png]]
 >
 >
 > - Intr ：

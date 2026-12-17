@@ -15,8 +15,8 @@ yt_link: https://music.youtube.com/watch?v=58RgLQ_0Ars&si=NvFXlzEJzAuG7a3D
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[StephanieH]] (D)
-> - **🎤 演唱：** [[虹竹]] (G)
+> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/StephanieH]] (D)
+> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/虹竹]] (G)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
@@ -24,7 +24,7 @@ yt_link: https://music.youtube.com/watch?v=58RgLQ_0Ars&si=NvFXlzEJzAuG7a3D
 
 
 > [!lyrics]
-> ![[assets/I just called to say I love you.png]]
+> ![[66 Publish/RyanKBSongList/assets/I just called to say I love you.png]]
 >
 >
 > - Intr ：

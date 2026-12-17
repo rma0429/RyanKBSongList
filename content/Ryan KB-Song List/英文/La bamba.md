@@ -22,7 +22,7 @@ yt_link: https://music.youtube.com/watch?v=P8PYQvl5HP4&si=lqtmYY5a0B8wnDpN
 
 
 > [!lyrics]
-> ![[assets/La bamba.png]]
+> ![[66 Publish/RyanKBSongList/assets/La bamba.png]]
 >
 >
 > - Intr ：

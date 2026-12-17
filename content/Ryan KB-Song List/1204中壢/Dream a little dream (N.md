@@ -5,5 +5,5 @@ OG(C)
 In
 1.6.2.5.3.6.2.5.0
 
-![[Assets/Screenshot_2026_1204_143834.png]]
+![[99 System/Assets/Screenshot_2026_1204_143834.png]]
 

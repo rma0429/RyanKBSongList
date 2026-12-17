@@ -22,7 +22,7 @@ yt_link: https://music.youtube.com/watch?v=YZSGRv02THg&si=EzWXjXP6angk-Trl
 
 
 > [!lyrics]
-> ![[assets/Don’t wanna miss a thing.png]]
+> ![[66 Publish/RyanKBSongList/assets/Don’t wanna miss a thing.png]]
 >
 >
 > - Intr ：[Piano]

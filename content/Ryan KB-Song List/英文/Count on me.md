@@ -14,7 +14,7 @@ yt_link: https://music.youtube.com/watch?v=VIHFZEYGA3g&si=esOLwQ0ru3TdDL7P
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[虹竹]] (D)
+> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/虹竹]] (D)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
@@ -22,7 +22,7 @@ yt_link: https://music.youtube.com/watch?v=VIHFZEYGA3g&si=esOLwQ0ru3TdDL7P
 
 
 > [!lyrics]
-> ![[assets/Count on me.png]]
+> ![[66 Publish/RyanKBSongList/assets/Count on me.png]]
 >
 >
 > - Intr ：

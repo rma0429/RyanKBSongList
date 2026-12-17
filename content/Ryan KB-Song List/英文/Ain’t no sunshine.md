@@ -22,7 +22,7 @@ yt_link: https://music.youtube.com/watch?v=8jjbhrR15Y8&si=SEuiSDPjCKIl95Ao
 
 
 > [!lyrics]
-> ![[assets/Ain’t no sunshine.png]]
+> ![[66 Publish/RyanKBSongList/assets/Ain’t no sunshine.png]]
 >
 >
 > - Intr ：

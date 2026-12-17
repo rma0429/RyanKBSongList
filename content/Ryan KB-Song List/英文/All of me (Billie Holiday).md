@@ -15,9 +15,9 @@ yt_link: https://music.youtube.com/watch?v=e5oP75OKAdE&si=VceTaMduhYPItA9R
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[StephanieH]] (F)
-> - **🎤 演唱：** [[虹竹]] (G)
-> - **🎤 演唱：** [[小丰]] (G)
+> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/StephanieH]] (F)
+> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/虹竹]] (G)
+> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/小丰]] (G)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
@@ -25,7 +25,7 @@ yt_link: https://music.youtube.com/watch?v=e5oP75OKAdE&si=VceTaMduhYPItA9R
 
 
 > [!lyrics]
-> ![[assets/All of me (Billie Holiday).png]]
+> ![[66 Publish/RyanKBSongList/assets/All of me (Billie Holiday).png]]
 >
 >
 > - Intr ：

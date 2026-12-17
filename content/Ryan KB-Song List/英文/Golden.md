@@ -23,7 +23,7 @@ yt_link: https://music.youtube.com/watch?v=9_bTl2vvYQg&si=5IfL8F5aKMWmP2uW
 
 
 > [!lyrics]
-> ![[assets/Golden.png]]
+> ![[66 Publish/RyanKBSongList/assets/Golden.png]]
 >
 >141 Mute ACC 1
 >

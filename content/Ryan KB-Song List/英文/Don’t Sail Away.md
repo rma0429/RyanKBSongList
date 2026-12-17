@@ -14,7 +14,7 @@ yt_link: https://music.youtube.com/watch?v=ewkB-qZKIZs&si=2DzlSeeCZr6H2j9F
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[小丰]] (C)
+> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/小丰]] (C)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
@@ -22,7 +22,7 @@ yt_link: https://music.youtube.com/watch?v=ewkB-qZKIZs&si=2DzlSeeCZr6H2j9F
 
 
 > [!lyrics]
-> ![[assets/Don’t Sail Away.png]]
+> ![[66 Publish/RyanKBSongList/assets/Don’t Sail Away.png]]
 >
 >
 > - Intr ：

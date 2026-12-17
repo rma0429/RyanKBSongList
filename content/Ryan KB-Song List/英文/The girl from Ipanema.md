@@ -15,8 +15,8 @@ yt_link: https://music.youtube.com/watch?v=EAiIR-IXvmc&si=921JQEGJWu3G3juh
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[StephanieH]] (F)
-> - **🎤 演唱：** [[虹竹]] (F)
+> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/StephanieH]] (F)
+> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/虹竹]] (F)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
@@ -24,9 +24,9 @@ yt_link: https://music.youtube.com/watch?v=EAiIR-IXvmc&si=921JQEGJWu3G3juh
 
 
 > [!lyrics]
-> ![[assets/The girl from Ipanema.png]]
+> ![[66 Publish/RyanKBSongList/assets/The girl from Ipanema.png]]
 >
->![[Assets/Screenshot_2026_0418_144629 1.png]]
+>![[99 System/Assets/Screenshot_2026_0418_144629 1.png]]
 > - Intr ：
 > - Ver. ：
 > - PrC.：

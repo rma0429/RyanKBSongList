@@ -21,7 +21,7 @@ yt_link: https://music.youtube.com/watch?v=nEQmbFWnQeE&si=n4uBVKxLMxknUEG-
 
 
 > [!lyrics]
-> ![[assets/Brown Eyed Girl.png]]
+> ![[66 Publish/RyanKBSongList/assets/Brown Eyed Girl.png]]
 >
 >
 > - Intr ：

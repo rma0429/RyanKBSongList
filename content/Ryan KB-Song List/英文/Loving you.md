@@ -17,9 +17,9 @@ yt_link: https://music.youtube.com/watch?v=KhaUnHJjS8A&si=TMb0cKE6B2EI5DAx
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[StephanieH]] (G)
-> - **🎤 演唱：** [[小丰]] (G)
-> - **🎤 演唱：** [[虹竹]] (G)
+> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/StephanieH]] (G)
+> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/小丰]] (G)
+> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/虹竹]] (G)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
@@ -28,7 +28,7 @@ yt_link: https://music.youtube.com/watch?v=KhaUnHJjS8A&si=TMb0cKE6B2EI5DAx
 
 
 > [!lyrics]
-> ![[assets/Loving you.png]]
+> ![[66 Publish/RyanKBSongList/assets/Loving you.png]]
 >
 >
 > - Intr ：

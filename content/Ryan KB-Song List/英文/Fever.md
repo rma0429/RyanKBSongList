@@ -14,7 +14,7 @@ yt_link: https://music.youtube.com/watch?v=JBANWpzsHts&si=KcbyJM7E212a7mVj
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[小丰]] (D)
+> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/小丰]] (D)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
@@ -22,7 +22,7 @@ yt_link: https://music.youtube.com/watch?v=JBANWpzsHts&si=KcbyJM7E212a7mVj
 
 
 > [!lyrics]
-> ![[assets/Fever.png]]
+> ![[66 Publish/RyanKBSongList/assets/Fever.png]]
 >
 >
 > - Intr ：

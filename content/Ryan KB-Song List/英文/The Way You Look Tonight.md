@@ -16,8 +16,8 @@ yt_link: https://music.youtube.com/watch?v=YFham2Xu6nA&si=im4V-LMl4gJ-aj1i
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[StephanieH]] (Bb)
-> - **🎤 演唱：** [[虹竹]] (B)
+> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/StephanieH]] (Bb)
+> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/虹竹]] (B)
 > - **🎤 演唱：** [[Djavan]] (Ab)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
@@ -26,5 +26,5 @@ yt_link: https://music.youtube.com/watch?v=YFham2Xu6nA&si=im4V-LMl4gJ-aj1i
 
 
 > [!lyrics]
-> ![[assets/The Way You Look Tonight.png]]
-![[Assets/螢幕擷取畫面 2026-06-18 185903.png]]
+> ![[66 Publish/RyanKBSongList/assets/The Way You Look Tonight.png]]
+![[99 System/Assets/螢幕擷取畫面 2026-06-18 185903.png]]

@@ -14,14 +14,14 @@ yt_link: https://music.youtube.com/watch?v=Z_slTWayFK0&si=U9E77xG6-ZDMb0Yk
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[小天]] (D)
+> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/小天]] (D)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
 > - 🥁 Volare Gipsy - 151 (BPM: 120)
 
 > [!lyrics]
-> ![[assets/Waka Waka.png]]
+> ![[66 Publish/RyanKBSongList/assets/Waka Waka.png]]
 >
 >
 >In:[1-1]

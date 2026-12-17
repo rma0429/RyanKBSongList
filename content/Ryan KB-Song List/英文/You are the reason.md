@@ -15,8 +15,8 @@ yt_link: https://music.youtube.com/watch?v=2Kiob5f9A1g&si=4WPNPcbCXEx9Yu4Z
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[StephanieH]] (Db)
-> - **🎤 演唱：** [[虹竹]] (D)
+> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/StephanieH]] (Db)
+> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/虹竹]] (D)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
@@ -24,7 +24,7 @@ yt_link: https://music.youtube.com/watch?v=2Kiob5f9A1g&si=4WPNPcbCXEx9Yu4Z
 
 
 > [!lyrics]
-> ![[assets/You are the reason.png]]
+> ![[66 Publish/RyanKBSongList/assets/You are the reason.png]]
 >
 >
 > - Intr ：

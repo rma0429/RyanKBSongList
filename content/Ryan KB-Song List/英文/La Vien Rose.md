@@ -16,9 +16,9 @@ yt_link: https://music.youtube.com/watch?v=qPU8mENUBXk&si=zS30Fh_ebNEIftIe
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[StephanieH]] (Ab)
-> - **🎤 演唱：** [[小丰]] (F)
-> - **🎤 演唱：** [[虹竹]] (G)
+> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/StephanieH]] (Ab)
+> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/小丰]] (F)
+> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/虹竹]] (G)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
@@ -26,7 +26,7 @@ yt_link: https://music.youtube.com/watch?v=qPU8mENUBXk&si=zS30Fh_ebNEIftIe
 
 
 > [!lyrics]
-> ![[assets/La Vien Rose.png]]
+> ![[66 Publish/RyanKBSongList/assets/La Vien Rose.png]]
 >
 >
 > - Intr ：

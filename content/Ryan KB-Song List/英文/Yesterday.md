@@ -21,7 +21,7 @@ yt_link: https://music.youtube.com/watch?v=fCV9oqtwyVA&si=-TcMld6CBhbP6c9l
 
 
 > [!lyrics]
-> ![[assets/Yesterday.png]]
+> ![[66 Publish/RyanKBSongList/assets/Yesterday.png]]
 >
 >
 > - Intr ：

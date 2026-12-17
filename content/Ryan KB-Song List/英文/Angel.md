@@ -14,7 +14,7 @@ yt_link: https://music.youtube.com/watch?v=gGkwSro5Ti8&si=yQ87dUmaX6rzv69d
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[StephanieH]] (Db)
+> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/StephanieH]] (Db)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
@@ -22,7 +22,7 @@ yt_link: https://music.youtube.com/watch?v=gGkwSro5Ti8&si=yQ87dUmaX6rzv69d
 
 
 > [!lyrics]
-> ![[assets/Angel.png]]
+> ![[66 Publish/RyanKBSongList/assets/Angel.png]]
 >
 >
 > - Intr ：

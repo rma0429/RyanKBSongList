@@ -15,8 +15,8 @@ yt_link: https://music.youtube.com/watch?v=UOf6uHwB3Tk&si=uyBjdRSSSgTR3_mp
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[StephanieH]] (C)
-> - **🎤 演唱：** [[虹竹]] (Eb)
+> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/StephanieH]] (C)
+> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/虹竹]] (Eb)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
@@ -24,7 +24,7 @@ yt_link: https://music.youtube.com/watch?v=UOf6uHwB3Tk&si=uyBjdRSSSgTR3_mp
 
 
 > [!lyrics]
-> ![[assets/Lost star.png]]
+> ![[66 Publish/RyanKBSongList/assets/Lost star.png]]
 >
 >
 > - Intr ：

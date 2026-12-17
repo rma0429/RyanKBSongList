@@ -15,8 +15,8 @@ yt_link: https://music.youtube.com/watch?v=V1bFr2SWP1I&si=rHPqfovBxulvbmgA
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[StephanieH]] (G)
-> - **🎤 演唱：** [[虹竹]] (C)
+> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/StephanieH]] (G)
+> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/虹竹]] (C)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
@@ -24,7 +24,7 @@ yt_link: https://music.youtube.com/watch?v=V1bFr2SWP1I&si=rHPqfovBxulvbmgA
 
 
 > [!lyrics]
-> ![[assets/Over the rainbow.png]]
+> ![[66 Publish/RyanKBSongList/assets/Over the rainbow.png]]
 >
 >
 > - Intr ：

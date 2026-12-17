@@ -23,7 +23,7 @@ yt_link: https://music.youtube.com/watch?v=z1NfVi6SM3Q&si=b8gOs06Emrau3PpH
 
 
 > [!lyrics]
-> ![[assets/You Are My Sunshine.png]]
+> ![[66 Publish/RyanKBSongList/assets/You Are My Sunshine.png]]
 >
 >
 > - Intr ：

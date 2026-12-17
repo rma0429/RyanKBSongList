@@ -15,8 +15,8 @@ yt_link: https://music.youtube.com/watch?v=Voo86mlxZvA&si=1h8qU796v5nEGvm3
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[StephanieH]] (B)
-> - **🎤 演唱：** [[虹竹]] (C)
+> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/StephanieH]] (B)
+> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/虹竹]] (C)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
@@ -24,7 +24,7 @@ yt_link: https://music.youtube.com/watch?v=Voo86mlxZvA&si=1h8qU796v5nEGvm3
 
 
 > [!lyrics]
-> ![[assets/Always Remember Us This Way.png]]
+> ![[66 Publish/RyanKBSongList/assets/Always Remember Us This Way.png]]
 >
 >
 > - Intr ：

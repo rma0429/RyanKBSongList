@@ -14,7 +14,7 @@ yt_link: https://music.youtube.com/watch?v=dxQrwl1rC9A&si=DAIXDMZn002P3idr
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[StephanieH]] (C)
+> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/StephanieH]] (C)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
@@ -22,7 +22,7 @@ yt_link: https://music.youtube.com/watch?v=dxQrwl1rC9A&si=DAIXDMZn002P3idr
 
 
 > [!lyrics]
-> ![[assets/Because You Loved Me.png]]
+> ![[66 Publish/RyanKBSongList/assets/Because You Loved Me.png]]
 >
 >
 >[AC 1]

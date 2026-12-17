@@ -19,4 +19,4 @@ yt_link: https://music.youtube.com/watch?v=KGmgHjSX0wY&list=PL4-YINOqmZE9_1DH747
 > 
 > - 🥁 Country Beat - 254 (BPM: 130)
 
-![[Assets/Pasted image 20260524122622.jpg]]
+![[99 System/Assets/Pasted image 20260524122622.jpg]]

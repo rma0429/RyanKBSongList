@@ -14,7 +14,7 @@ yt_link: https://music.youtube.com/watch?v=ZBQkuO-0yO8&si=Oi5UdYjQPC3CHkHM
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[StephanieH]] (Bb)
+> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/StephanieH]] (Bb)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
@@ -22,7 +22,7 @@ yt_link: https://music.youtube.com/watch?v=ZBQkuO-0yO8&si=Oi5UdYjQPC3CHkHM
 
 
 > [!lyrics]
-> ![[assets/I'm Like A Bird.png]]
+> ![[66 Publish/RyanKBSongList/assets/I'm Like A Bird.png]]
 >
 >
 > - Intr ：

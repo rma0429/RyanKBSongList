@@ -14,7 +14,7 @@ yt_link: https://music.youtube.com/watch?v=Q131ZJ6YkG0&si=H7S36TrbUR_-CCX_
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[小丰]] (E)
+> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/小丰]] (E)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
@@ -22,7 +22,7 @@ yt_link: https://music.youtube.com/watch?v=Q131ZJ6YkG0&si=H7S36TrbUR_-CCX_
 
 
 > [!lyrics]
-> ![[assets/Route 66.png]]
+> ![[66 Publish/RyanKBSongList/assets/Route 66.png]]
 >
 >
 > - Intr ：

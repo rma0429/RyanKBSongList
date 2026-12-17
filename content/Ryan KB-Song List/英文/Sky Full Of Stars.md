@@ -14,7 +14,7 @@ yt_link: https://music.youtube.com/watch?v=KWuyx6yZ21U&si=-xl4fQsNzA-zoetw
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[StephanieH]] (Gb)
+> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/StephanieH]] (Gb)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
@@ -22,7 +22,7 @@ yt_link: https://music.youtube.com/watch?v=KWuyx6yZ21U&si=-xl4fQsNzA-zoetw
 
 
 > [!lyrics]
-> ![[assets/Sky Full Of Stars.png]]
+> ![[66 Publish/RyanKBSongList/assets/Sky Full Of Stars.png]]
 >
 >6…4…1…5…
 After last drop

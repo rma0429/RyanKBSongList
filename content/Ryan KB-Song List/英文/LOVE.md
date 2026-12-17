@@ -16,9 +16,9 @@ yt_link: https://music.youtube.com/watch?v=gZYtes1RO_w&si=75Cc3kIB2SKGD7_U
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[StephanieH]] (F)
-> - **🎤 演唱：** [[小丰]] (F)
-> - **🎤 演唱：** [[虹竹]] (G)
+> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/StephanieH]] (F)
+> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/小丰]] (F)
+> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/虹竹]] (G)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
@@ -26,7 +26,7 @@ yt_link: https://music.youtube.com/watch?v=gZYtes1RO_w&si=75Cc3kIB2SKGD7_U
 
 
 > [!lyrics]
-> ![[assets/LOVE.png]]
+> ![[66 Publish/RyanKBSongList/assets/LOVE.png]]
 >
 >
 > - Intr ：

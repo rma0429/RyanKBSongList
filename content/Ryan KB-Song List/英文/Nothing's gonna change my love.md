@@ -17,9 +17,9 @@ yt_link: https://music.youtube.com/watch?v=f1De87ETXwo&si=YjW4rBH1L6Dp4oEk
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[StephanieH]] (F)
-> - **🎤 演唱：** [[小丰]] (Gb)
-> - **🎤 演唱：** [[虹竹]] (Gb)
+> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/StephanieH]] (F)
+> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/小丰]] (Gb)
+> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/虹竹]] (Gb)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
@@ -28,7 +28,7 @@ yt_link: https://music.youtube.com/watch?v=f1De87ETXwo&si=YjW4rBH1L6Dp4oEk
 
 
 > [!lyrics]
-> ![[assets/Nothing's gonna change my love.png]]
+> ![[66 Publish/RyanKBSongList/assets/Nothing's gonna change my love.png]]
 >
 >
 > - Intr ：

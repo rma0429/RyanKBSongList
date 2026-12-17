@@ -26,14 +26,11 @@ Check the graph on the right to see how songs and artists are connected.
 
 Exclusive playlists for collaborating artists
 合作歌手專屬歌單
-- [[Brandon]]
-- [[Djavan]]
-- [[Ryan ]]
-- [[StephanieH]]
-- [[歐育齊]]
-- [[小丰]]
-- [[小天]]
-- [[虹竹]]
+- [[66 Publish/RyanKBSongList/Singer/Ryan]]
+- [[66 Publish/RyanKBSongList/Singer/StephanieH]]
+- [[66 Publish/RyanKBSongList/Singer/小丰]]
+- [[66 Publish/RyanKBSongList/Singer/小天]]
+- [[66 Publish/RyanKBSongList/Singer/虹竹]]
 
 
 

@@ -15,7 +15,7 @@ yt_link: https://music.youtube.com/watch?v=-WrSLR5oEao&si=_SoyHz4as_c2UTuz
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[虹竹]] (Eb)
+> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/虹竹]] (Eb)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
@@ -24,7 +24,7 @@ yt_link: https://music.youtube.com/watch?v=-WrSLR5oEao&si=_SoyHz4as_c2UTuz
 
 
 > [!lyrics]
-> ![[assets/Valerie.png]]
+> ![[66 Publish/RyanKBSongList/assets/Valerie.png]]
 >
 >
 > - Intr ：

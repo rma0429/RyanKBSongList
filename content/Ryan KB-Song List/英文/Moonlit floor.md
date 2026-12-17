@@ -14,7 +14,7 @@ yt_link: https://music.youtube.com/watch?v=bUJDs5eN5lc&si=XwKrJAHS5tYyx7no
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[StephanieH]] (Eb)
+> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/StephanieH]] (Eb)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
@@ -22,7 +22,7 @@ yt_link: https://music.youtube.com/watch?v=bUJDs5eN5lc&si=XwKrJAHS5tYyx7no
 
 1…1….2…4m…
 > [!lyrics]
-> ![[assets/Moonlit floor.png]]
+> ![[66 Publish/RyanKBSongList/assets/Moonlit floor.png]]
 >
 >
 > - Intr ：

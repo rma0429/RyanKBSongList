@@ -15,8 +15,8 @@ yt_link: https://music.youtube.com/watch?v=kIft-LUHHVA&si=rBESdZ9H06lzf9Ns
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[StephanieH]] (Eb)
-> - **🎤 演唱：** [[小丰]] (C)
+> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/StephanieH]] (Eb)
+> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/小丰]] (C)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
@@ -24,7 +24,7 @@ yt_link: https://music.youtube.com/watch?v=kIft-LUHHVA&si=rBESdZ9H06lzf9Ns
 
 
 > [!lyrics]
-> ![[assets/Espresso.png]]
+> ![[66 Publish/RyanKBSongList/assets/Espresso.png]]
 >
 >
 > - Intr ：

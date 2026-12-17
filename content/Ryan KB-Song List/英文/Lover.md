@@ -13,7 +13,7 @@ yt_link: https://music.youtube.com/watch?v=uLL2xTK35Qc&si=L2tM1B33a9aWQ3jC
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[StephanieH]] (G)
+> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/StephanieH]] (G)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
@@ -21,7 +21,7 @@ yt_link: https://music.youtube.com/watch?v=uLL2xTK35Qc&si=L2tM1B33a9aWQ3jC
 
 
 > [!lyrics]
-> ![[assets/Lover.png]]
+> ![[66 Publish/RyanKBSongList/assets/Lover.png]]
 >
 >
 > - Intr ：

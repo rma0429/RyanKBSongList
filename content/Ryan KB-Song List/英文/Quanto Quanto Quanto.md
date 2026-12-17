@@ -15,8 +15,8 @@ yt_link: https://music.youtube.com/watch?v=jQWp1azgPXs&si=KTmHgijad5-VK-i4
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[StephanieH]] (F)
-> - **🎤 演唱：** [[虹竹]] (F)
+> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/StephanieH]] (F)
+> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/虹竹]] (F)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
@@ -25,7 +25,7 @@ yt_link: https://music.youtube.com/watch?v=jQWp1azgPXs&si=KTmHgijad5-VK-i4
 
 
 > [!lyrics]
-> ![[assets/Quanto Quanto Quanto.png]]
+> ![[66 Publish/RyanKBSongList/assets/Quanto Quanto Quanto.png]]
 >
 >
 > - Intr ：

@@ -14,14 +14,14 @@ yt_link: https://music.youtube.com/watch?v=W_12imke4UQ&si=4W23KTDyDwiYpDfg
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[小天]] (E)
+> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/小天]] (E)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
 > - 🥁 Due Beat - 48 (BPM: 88)
 
 > [!lyrics]
-> ![[assets/Price tag.png]]
+> ![[66 Publish/RyanKBSongList/assets/Price tag.png]]
 >
 >In:
 >1 3 6 4 

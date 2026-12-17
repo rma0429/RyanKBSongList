@@ -16,9 +16,9 @@ yt_link: https://music.youtube.com/watch?v=k3smYB3Nfqc&si=ghHywz6bedk2wXR-
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[StephanieH]] (Ab)
-> - **🎤 演唱：** [[小丰]] (Ab)
-> - **🎤 演唱：** [[虹竹]] (Ab)
+> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/StephanieH]] (Ab)
+> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/小丰]] (Ab)
+> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/虹竹]] (Ab)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
@@ -26,7 +26,7 @@ yt_link: https://music.youtube.com/watch?v=k3smYB3Nfqc&si=ghHywz6bedk2wXR-
 
 
 > [!lyrics]
-> ![[assets/Love Me Like You Do.png]]
+> ![[66 Publish/RyanKBSongList/assets/Love Me Like You Do.png]]
 >
 >
 > - Intr ：

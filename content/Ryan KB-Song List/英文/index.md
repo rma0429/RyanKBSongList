@@ -28,11 +28,11 @@ Exclusive playlists for collaborating artists
 合作歌手專屬歌單
 - [[Brandon]]
 - [[Djavan]]
-- [[Ryan ]]
+- [[66 Publish/RyanKBSongList/Singer/Ryan]]
 - [[RyanKBSongList/content/Singer/StephanieH]]
 - [[歐育齊]]
 - [[RyanKBSongList/content/Singer/小丰]]
-- [[小天]]
+- [[66 Publish/RyanKBSongList/Singer/小天]]
 - [[RyanKBSongList/content/Singer/虹竹]]
 
 

@@ -14,7 +14,7 @@ yt_link: https://music.youtube.com/watch?v=JvZiZEcsOJY&si=qji4v41kXZYIMI9H
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[StephanieH]] (C)
+> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/StephanieH]] (C)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
@@ -22,7 +22,7 @@ yt_link: https://music.youtube.com/watch?v=JvZiZEcsOJY&si=qji4v41kXZYIMI9H
 
 
 > [!lyrics]
-> ![[assets/Lost without you.png]]
+> ![[66 Publish/RyanKBSongList/assets/Lost without you.png]]
 >
 >
 > - Intr ：

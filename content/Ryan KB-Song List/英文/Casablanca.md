@@ -16,9 +16,9 @@ yt_link: https://music.youtube.com/watch?v=zPl2IJVf_tY&si=iKC0KKCI19Fj3-lH
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[StephanieH]] (E)
-> - **🎤 演唱：** [[虹竹]] (Gb)
-> - **🎤 演唱：** [[小丰]] (F)
+> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/StephanieH]] (E)
+> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/虹竹]] (Gb)
+> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/小丰]] (F)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
@@ -26,7 +26,7 @@ yt_link: https://music.youtube.com/watch?v=zPl2IJVf_tY&si=iKC0KKCI19Fj3-lH
 
 
 > [!lyrics]
-> ![[assets/Casablanca.png]]
+> ![[66 Publish/RyanKBSongList/assets/Casablanca.png]]
 >
 >**In 23613 7213**
 > - Intr ：

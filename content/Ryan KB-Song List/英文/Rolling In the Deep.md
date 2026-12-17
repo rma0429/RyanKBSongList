@@ -18,7 +18,7 @@ yt_link: https://music.youtube.com/watch?v=4ujBQOzs6Lw&si=hRfGH0Jl4vixZwQw
 > - 🥁 Rolling Rock - 128 (BPM: 105)
 
 > [!lyrics]
-> ![[assets/Rolling In the Deep.png]]
+> ![[66 Publish/RyanKBSongList/assets/Rolling In the Deep.png]]
 >
 >
 > - Intr ：[1-1]

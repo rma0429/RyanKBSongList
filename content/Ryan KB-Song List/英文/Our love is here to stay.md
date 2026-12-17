@@ -14,7 +14,7 @@ yt_link: https://music.youtube.com/watch?v=APAhPg_CHRA&si=5VoiT-1uDGSFReM0
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[StephanieH]] (C)
+> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/StephanieH]] (C)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
@@ -22,7 +22,7 @@ yt_link: https://music.youtube.com/watch?v=APAhPg_CHRA&si=5VoiT-1uDGSFReM0
 
 
 > [!lyrics]
-> ![[assets/Our love is here to stay.png]]
+> ![[66 Publish/RyanKBSongList/assets/Our love is here to stay.png]]
 >
 >
 > - Intr ：

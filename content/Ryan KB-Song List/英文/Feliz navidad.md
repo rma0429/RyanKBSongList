@@ -14,7 +14,7 @@ yt_link: https://music.youtube.com/watch?v=N8NcQzMQN_U&si=VEG3qMBUzFb3a5UT
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[小丰]] (F)
+> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/小丰]] (F)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
@@ -22,7 +22,7 @@ yt_link: https://music.youtube.com/watch?v=N8NcQzMQN_U&si=VEG3qMBUzFb3a5UT
 
 
 > [!lyrics]
-> ![[assets/Feliz navidad.png]]
+> ![[66 Publish/RyanKBSongList/assets/Feliz navidad.png]]
 >
 >
 > - Intr ：

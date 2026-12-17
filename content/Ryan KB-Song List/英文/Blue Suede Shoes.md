@@ -21,7 +21,7 @@ yt_link: https://music.youtube.com/watch?v=oA-ACOQSvwY&si=CC9X-ewu53eEz-DV
 > - 🥁 Gol Rock'N - 95 (BPM: 180)
 
 > [!lyrics]
-> ![[assets/Blue Suede Shoes.png]]
+> ![[66 Publish/RyanKBSongList/assets/Blue Suede Shoes.png]]
 >
 >
 > - Intr ：

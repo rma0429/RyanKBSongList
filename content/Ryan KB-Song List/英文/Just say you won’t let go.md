@@ -15,7 +15,7 @@ yt_link: https://music.youtube.com/watch?v=TUnEJM6W-Fw&si=mx-GlZQ2fwOrVuwr
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[StephanieH]] (C)
+> - **🎤 演唱：** [[66 Publish/RyanKBSongList/Singer/StephanieH]] (C)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
@@ -24,7 +24,7 @@ yt_link: https://music.youtube.com/watch?v=TUnEJM6W-Fw&si=mx-GlZQ2fwOrVuwr
 
 
 > [!lyrics]
-> ![[assets/Just say you won’t let go.png]]
+> ![[66 Publish/RyanKBSongList/assets/Just say you won’t let go.png]]
 >
 >
 > - Intr ：

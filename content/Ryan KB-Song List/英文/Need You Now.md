@@ -4,4 +4,4 @@ tags:
 org_artist:
 yt_link:
 ---
-![[Need You Now.png]]
+![[66 Publish/RyanKBSongList/assets/Need You Now.png]]
